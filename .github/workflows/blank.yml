@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sahidul Islam — Portfolio</title>
+  <meta name="description" content="Sahidul Islam — Computer Operator. Portfolio showcasing projects, skills and contact." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#98a0b3; --accent:#6ee7b7; --glass: rgba(255,255,255,0.04);
+      --radius:12px; font-family: Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071231 0%, #07121a 60%);color:#e6eef6}
+    .container{max-width:980px;margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#11998e,#38ef7d);display:flex;align-items:center;justify-content:center;font-weight:700;color:#072027}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:20px;margin-top:22px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start}
+    .about h2{margin-top:0}
+    .cta{display:flex;gap:12px;margin-top:18px}
+    .btn{background:var(--accent);color:#052524;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .outline{border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--muted);text-decoration:none}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+    .project{background:var(--glass);padding:14px;border-radius:10px}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width:820px){.hero{grid-template-columns:1fr}.avatar{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">SI</div>
+        <div>
+          <h1>Sahidul Islam</h1>
+          <p class="lead">Designer · Frontend Developer · Creative problem solver</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card hero" id="about" aria-labelledby="about-title">
+        <div class="about">
+          <h2 id="about-title">Hi — I'm Sahidul</h2>
+          <p style="color:var(--muted);line-height:1.6">I build elegant, fast websites and delightful digital experiences. I focus on clean UI, smooth interactions, and accessible code that scales. Below are a few selected projects — click any to view details.</p>
+
+          <div class="cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="outline" href="mailto:hello@sahidulislam.bio">Get in touch</a>
+          </div>
+
+          <div style="margin-top:16px">
+            <strong>Skills</strong>
+            <div class="skills" aria-hidden="false">
+              <span class="skill">HTML</span>
+              <span class="skill">CSS</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">React</span>
+              <span class="skill">Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <aside style="display:flex;flex-direction:column;gap:12px;align-items:center">
+          <div style="width:100%;background:linear-gradient(135deg,#0ea5a0,#7c3aed);padding:18px;border-radius:10px;text-align:center">
+            <strong style="font-size:20px">Available for work</strong>
+            <div style="color:var(--muted);margin-top:6px;font-size:13px">Open to freelance & remote roles</div>
+          </div>
+
+          <div style="width:100%;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px;text-align:center">
+            <div style="font-size:12px;color:var(--muted)">Download CV</div>
+            <a class="outline" href="#contact" style="display:inline-block;margin-top:8px">Get PDF</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="card" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Project A — Landing Page</h3>
+            <p style="color:var(--muted);margin:8px 0 12px;line-height:1.4">A responsive marketing site built with modern CSS and accessible components.</p>
+            <a class="outline" href="#">View case study</a>
+          </article>
+
+          <article class="project">
+            <h3>Project B — Web App</h3>
+            <p style="color:var(--muted);margin:8px 0 12px;line-height:1.4">A small React app focused on realtime UI and performance optimizations.</p>
+            <a class="outline" href="#">Live demo</a>
+          </article>
+
+          <article class="project">
+            <h3>Project C — Brand Site</h3>
+            <p style="color:var(--muted);margin:8px 0 12px;line-height:1.4">Design system, assets, and a static site for a small business.</p>
+            <a class="outline" href="#">View assets</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="card" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p style="color:var(--muted);">Want to work together or ask a question? Send a short message — I usually reply within a few days.</p>
+
+        <form action="mailto:hello@sahidulislam.bio" method="post" enctype="text/plain" style="display:flex;flex-direction:column;gap:10px;max-width:520px">
+          <input name="name" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <input name="email" placeholder="Your email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <textarea name="message" rows="5" placeholder="Message" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Send</button>
+            <a class="outline" href="mailto:hello@sahidulislam.bio">Or email directly</a>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>Sahidul Islam</strong> — Built with a minimal one‑page template</div>
+      <div style="margin-top:6px;color:var(--muted);font-size:13px">Hosted for free via GitHub Pages / Netlify / Vercel</div>
+    </footer>
+  </div>
+  <script>
+    // Smooth scrolling for on-page nav
+    document.querySelectorAll('nav a[id], nav a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault(); const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    });
+  </script>
+</body>
+</html>
